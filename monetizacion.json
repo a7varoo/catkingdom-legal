@@ -1,0 +1,11 @@
+{
+  "botin":  { "tope": 5, "factor": 2 },
+  "espera": { "tope": 3, "minutos": 30 },
+  "productos": {
+    "bolsita_gemas": { "gemas": 60 },
+    "saco_gemas":    { "gemas": 170 },
+    "cofre_gemas":   { "gemas": 360 },
+    "tesoro_gemas":  { "gemas": 760 },
+    "bienvenida":    { "gemas": 120 }
+  }
+}
