@@ -1,5 +1,5 @@
 {
-  "botin":  { "tope": 5, "factor": 2 },
+  "botin":  { "tope": 4, "factor": 2 },
   "espera": { "tope": 3, "minutos": 30 },
   "productos": {
     "bolsita_gemas": { "gemas": 60 },
